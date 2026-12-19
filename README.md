@@ -1,0 +1,19 @@
+# pgremlin Homebrew tap
+
+The desktop app for PGoblin, the agent that turns a GitHub issue into a tested draft
+pull request in your own fork, and stops for you to review it before anything ships.
+
+```sh
+brew install --cask pgremlin/tap/pgremlin
+```
+
+The app drives the `goblin` command line tool, which the cask does not include:
+
+```sh
+curl -fsSL https://pgremlin.com/install.sh | sh
+```
+
+The app is not yet notarized by Apple, so macOS may ask you to confirm the first open
+(System Settings, Privacy & Security, Open Anyway).
+
+Apple silicon only. More at https://pgremlin.com/install
