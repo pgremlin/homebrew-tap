@@ -4,8 +4,12 @@ The desktop app for PGoblin, the agent that turns a GitHub issue into a tested d
 pull request in your own fork, and stops for you to review it before anything ships.
 
 ```sh
-brew install --cask pgremlin/tap/pgremlin
+brew tap pgremlin/tap
+brew trust pgremlin/tap
+brew install --cask pgremlin
 ```
+
+Homebrew asks you to trust a tap that is not its own before it loads a cask from it.
 
 The app drives the `goblin` command line tool, which the cask does not include:
 
