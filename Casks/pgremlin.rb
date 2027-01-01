@@ -1,6 +1,6 @@
 cask "pgremlin" do
-  version "0.12.3"
-  sha256 "fdca50c861ca05ba9ab24c01ad506c7c2df239bb39bcc18739c8df7d8aae2c19"
+  version "0.12.6"
+  sha256 "19f236a7775df72b2940042ff2c24418461751f0e29806e4cda55eb92b0a9cc3"
 
   url "https://pgremlin.com/download/pgremlin_#{version}_aarch64.dmg"
   name "pgremlin"
